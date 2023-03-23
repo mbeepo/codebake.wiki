@@ -67,6 +67,12 @@ Every operation in codebake is named in `kebab-case` and may take zero or more p
 
 
 
+* **`url-encode`** - URL encodes a string [s-viour]
+
+
+* **`url-decode`** - URL decodes a string [s-viour]
+
+
 
 # Textual
 
